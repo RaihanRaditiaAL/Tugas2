@@ -1,0 +1,65 @@
+{
+  "POKEMON1": {
+    "Nama": "Haunter",
+    "Tipe": "Hantu Racun",
+    "Kelemahan": "tanah psychic hantu kegelapan",
+    "Tinggi": "1.6m",
+    "Berat": "0.1kg",
+    "Kategori": "Pokemon gas",
+    "Versi": "Haunter suka bersembunyi di dalam gelap, lalu menepuk pundak manusia dengan tangan gasnya. Sentuhannya membuat tubuh tidak akan berhenti gemetar."
+  },
+    "POKEMON2": {
+    "Nama": "Gengar",
+    "Tipe": "Hantu Racun",
+    "Kelemahan": "tanah psychic hantu kegelapan",
+    "Tinggi": "1.5 m",
+    "Berat": "40.5 kg",
+    "Kategori": "Pokémon Bayangan",
+    "Versi": "Untuk merebut nyawa targetnya, Gengar menyelinap ke dalam bayangan targetnya, dan terus terdiam menunggu kesempatan.        "
+  },
+   "POKEMON3": {
+    "Nama": "Mega Gengar",
+    "Tipe": "Hantu Racun",
+    "Kelemahan": "tanah psychic hantu kegelapan",
+    "Tinggi": "1.4 m",
+    "Berat": "40.5 kg",
+    "Kategori": "Pokémon Bayangan",
+    "Versi": "Pokémon ini mencoba untuk mengambil nyawa semua orang. Ia bahkan akan mencoba untuk mengutuk Trainernya yang adalah tuannya   "
+  },
+     "POKEMON4": {
+    "Nama": "Gengar Gigantamax",
+    "Tipe": "Hantu Racun",
+    "Kelemahan": "tanah psychic hantu kegelapan",
+    "Tinggi": "20.0 m",
+    "Berat": "???.? kg",
+    "Kategori": "Pokémon Bayangan",
+    "Versi": "Dipenuhi oleh energi kutukan. Kabarnya ujung dari mulut raksasa Gengar terhubung dengan alam baka"
+  },
+     "POKEMON5": {
+    "Nama": "Electrode Wujud Hisui",
+    "Tipe": "lISTRIK Daun",
+    "Kelemahan": "Api serangga racun es",
+    "Tinggi": "1.2 m",
+    "Berat": "71.0 kg",
+    "Kategori": "Pokémon badan bulat",
+    "Versi": "Struktur permukaan tubuh Electrode yang misterius sangat mirip dengan unsur Apricorn. Aliran listrik yang dilepaskannya saat jengkel sebanding dengan 20 kali sambaran petir."
+  },
+       "POKEMON6": {
+    "Nama": "Exeggcute",
+    "Tipe": "Daun psychic",
+    "Kelemahan": "Api serangga racun es terbang hantu kegelapan",
+    "Tinggi": "0.4 m",
+    "Berat": "2.5 kg",
+    "Kategori": "Pokémon Telur",
+    "Versi": "Jika ada yang mengiranya telur lalu menyentuhnya, kepala lainnya akan terus berkumpul dan menyerang secara berkelompok."
+  },
+         "POKEMON7": {
+    "Nama": "Exeggutor",
+    "Tipe": "Daun psychic",
+    "Kelemahan": "Api serangga racun es terbang hantu kegelapan",
+    "Tinggi": "2.0 m",
+    "Berat": "120.0 kg",
+    "Kategori": "Pokémon Kelapa",
+    "Versi": "Disebut sebagai Hutan Hujan Tropis Berjalan. Terdapat wajah pada masing-masing buahnya dan tiap-tiap buah memiliki kesadarannya sendiri."
+  }
+}
